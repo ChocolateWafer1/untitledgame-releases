@@ -1,6 +1,28 @@
 {
   "versions": [
     {
+      "version": "1.8.4",
+      "title": "Bug Fixes",
+      "date": "2026-12-01",
+      "size": "Bug fixes",
+      "summary": "Smoother vine climbing, ducks on top of the water, round bubbles and eight fixes in all.",
+      "intro": "Smoother vine climbing, ducks on top of the water, round bubbles and eight fixes in all.",
+      "download": "https://github.com/ChocolateWafer1/untitledgame-releases/releases/download/v1.8.4/UntitledGame-1.8.4-win.zip",
+      "bytes": 62291316,
+      "sha256": "95bf567864f83566410fbe3c5ab4b45426295db964bbcda7d5362d56b0af098e",
+      "sections": [
+        {
+          "title": "Fixed",
+          "items": [
+            "Climbing|Vines make a soft leafy sound, and holding up climbs to the top and steps onto the ledge without hopping.",
+            "Water|Bubbles are round, seaweed and rocks sit on the sand, and ducks stay on top of the water.",
+            "World edge|You no longer drift backwards at the edge of the world.",
+            "Big characters|Weight tops out at 700 lb, and big characters are wider against walls and fit their save card."
+          ]
+        }
+      ]
+    },
+    {
       "version": "1.8.3",
       "title": "More Body Weights",
       "date": "2026-11-27",
