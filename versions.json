@@ -1,6 +1,25 @@
 {
   "versions": [
     {
+      "version": "1.9.1",
+      "title": "Steady Save Cards",
+      "date": "2026-12-01",
+      "size": "Bug fixes",
+      "summary": "Characters on the save screen no longer shrink and grow while they wave.",
+      "intro": "Characters on the save screen no longer shrink and grow while they wave.",
+      "download": "https://github.com/ChocolateWafer1/untitledgame-releases/releases/download/v1.9.1/UntitledGame-1.9.1-win.zip",
+      "bytes": 62296327,
+      "sha256": "c5ea96b58f314b76eff6612de01a391d183c76845200280aa1d83eee9f76bd22",
+      "sections": [
+        {
+          "title": "Fixed",
+          "items": [
+            "Save screen|Hovering over a character no longer makes them shrink and grow while they wave."
+          ]
+        }
+      ]
+    },
+    {
       "version": "1.9.0",
       "title": "Flowing Water",
       "date": "2026-12-01",
