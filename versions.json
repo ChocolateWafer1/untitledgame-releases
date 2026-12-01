@@ -1,6 +1,34 @@
 {
   "versions": [
     {
+      "version": "1.9.0",
+      "title": "Flowing Water",
+      "date": "2026-12-01",
+      "size": "Big update",
+      "summary": "Water really flows now: lakes drain, the sea keeps pouring in, and every surface ripples.",
+      "intro": "Every lake, pool and sea in Untitled Game is now real, moving water.",
+      "download": "https://github.com/ChocolateWafer1/untitledgame-releases/releases/download/v1.9.0/UntitledGame-1.9.0-win.zip",
+      "bytes": 62296274,
+      "sha256": "5ab4689b5ba136fab28d1123909732912e44e5575270cba6853179d963ef8344",
+      "sections": [
+        {
+          "title": "New",
+          "items": [
+            "Flowing water|Dig beside a lake and it pours out through the gap, falls, spreads and evens out, and the lake drops.",
+            "Endless sea|Dig into the sea and it keeps pouring in, while its level stays the same.",
+            "Living surfaces|Waves spread when you jump in, swim, when rain falls or water pours in, and bounce off the shores.",
+            "Currents|Flowing water carries you and floating drops along with it."
+          ]
+        },
+        {
+          "title": "Improved",
+          "items": [
+            "Saving|Water you move is saved with your world."
+          ]
+        }
+      ]
+    },
+    {
       "version": "1.8.4",
       "title": "Bug Fixes",
       "date": "2026-12-01",
